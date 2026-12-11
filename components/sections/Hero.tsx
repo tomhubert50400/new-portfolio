@@ -18,14 +18,7 @@ export function Hero() {
       <ParticleField />
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-12 md:flex-row md:gap-16">
         <div className="flex-1">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-            <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-accent-green/20 bg-accent-green/10 px-4 py-1.5 text-xs text-accent-green">
-              <span className="h-2 w-2 rounded-full bg-accent-green" />
-              {t("badge")}
-            </span>
-          </motion.div>
-
-          <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="mt-6 text-4xl font-extrabold leading-tight md:text-6xl">
+          <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.1 }} className="text-4xl font-extrabold leading-tight md:text-6xl">
             {t("title1")}<br />
             <span className="gradient-text">{t("titleHighlight")}</span><br />
             {t("title2")}
