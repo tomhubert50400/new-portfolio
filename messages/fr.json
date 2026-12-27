@@ -77,6 +77,9 @@
     },
     "woeve": {
       "description": "Site vitrine bilingue français-anglais pour un studio de design produit, avec des animations déclenchées au défilement."
+    },
+    "qayloula": {
+      "description": "Démo de boutique en ligne pour une marque fictive de transats marocains, avec un configurateur 3D : choix de la corde, du bois et de l’inclinaison du dossier."
     }
   },
   "techStack": {

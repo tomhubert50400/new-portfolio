@@ -77,6 +77,9 @@
     },
     "woeve": {
       "description": "A bilingual French-English website for a product design studio, with scroll-triggered animations."
+    },
+    "qayloula": {
+      "description": "Demo online store for a fictional Moroccan sun lounger brand, with a 3D configurator for the rope, wood, and backrest angle."
     }
   },
   "techStack": {

@@ -65,4 +65,15 @@ export const projects: Project[] = [
       { label: "Projects", path: "/#projets" },
     ],
   },
+  {
+    slug: "qayloula",
+    name: "Qayloula",
+    descriptionKey: "projects.qayloula.description",
+    tags: ["Three.js", "JavaScript", "HTML", "CSS"],
+    image: "/images/projects/qayloula.webp",
+    liveUrl: "https://transats.zerqua.com/",
+    pages: [
+      { label: "Home", path: "/" },
+    ],
+  },
 ];
