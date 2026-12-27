@@ -7,8 +7,8 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 import { skills } from "@/data/skills";
 import { Skill } from "@/lib/types";
 
-const topRow = skills.slice(0, 6);
-const bottomRow = skills.slice(6);
+const topRow = skills.slice(0, 7);
+const bottomRow = skills.slice(7);
 
 export function TechStack() {
   const t = useTranslations();

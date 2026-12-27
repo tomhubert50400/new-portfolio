@@ -96,7 +96,9 @@
     "git": { "description": "Feature branches, rebasing, and readable commit histories. I use Git every day across my projects." },
     "docker": { "description": "Development environments, Docker Compose stacks, and self-hosted services. I also run my own infrastructure at home." },
     "restapi": { "description": "Design, development, and documentation of REST APIs, including authentication, rate limiting, and versioning." },
-    "auth": { "description": "JWT, OAuth, sessions, and role-based access control for securing web and mobile applications." }
+    "auth": { "description": "JWT, OAuth, sessions, and role-based access control for securing web and mobile applications." },
+    "reactnative": { "description": "I use Expo, React Navigation, and Reanimated to build an iOS and Android app for tracking films and series." },
+    "swift": { "description": "Native iOS apps built with SwiftUI. Used for Kusodu, published on the App Store." }
   },
   "contact": {
     "title": "Have a project in mind?",

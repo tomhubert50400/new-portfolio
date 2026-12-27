@@ -13,4 +13,6 @@ export const skills: Skill[] = [
   { name: "Docker", icon: "🐳", color: "#1d63ed", size: "sm", yearsOfExperience: 2, descriptionKey: "skills.docker.description", subSkills: ["Compose", "Images", "Volumes"] },
   { name: "REST API", icon: "🔌", color: "#8b5cf6", size: "sm", yearsOfExperience: 5, descriptionKey: "skills.restapi.description", subSkills: ["Design", "Auth", "Rate Limiting"] },
   { name: "Auth", icon: "🔑", color: "#ec4899", size: "sm", yearsOfExperience: 4, descriptionKey: "skills.auth.description", subSkills: ["JWT", "OAuth", "Session", "RBAC"] },
+  { name: "React Native", icon: "RN", color: "#61dafb", size: "sm", yearsOfExperience: 1, descriptionKey: "skills.reactnative.description", subSkills: ["Expo", "React Navigation", "Reanimated", "Push Notifications"] },
+  { name: "Swift", icon: "🐦", color: "#f05138", size: "sm", yearsOfExperience: 1, descriptionKey: "skills.swift.description", subSkills: ["SwiftUI", "StoreKit", "PencilKit", "App Store"] },
 ];

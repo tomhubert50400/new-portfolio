@@ -96,7 +96,9 @@
     "git": { "description": "Branches de fonctionnalités, rebase et historique de commits lisible. Utilisé au quotidien sur tous mes projets." },
     "docker": { "description": "Environnements de développement, stacks Docker Compose et services auto-hébergés. Je gère aussi ma propre infrastructure à domicile." },
     "restapi": { "description": "Conception, développement et documentation d’API REST : authentification, limitation de débit et gestion des versions." },
-    "auth": { "description": "JWT, OAuth, sessions et contrôle d’accès par rôle pour sécuriser les applications web et mobiles." }
+    "auth": { "description": "JWT, OAuth, sessions et contrôle d’accès par rôle pour sécuriser les applications web et mobiles." },
+    "reactnative": { "description": "Développement d’une application iOS et Android de suivi de films et séries avec Expo, React Navigation et Reanimated." },
+    "swift": { "description": "Développement d’applications iOS natives avec SwiftUI. Utilisé pour Kusodu, publié sur l’App Store." }
   },
   "contact": {
     "title": "Un projet en tête ?",
